@@ -1,6 +1,7 @@
 export { Text } from "./Text";
 export { Button } from "./Button";
 export { Input } from "./Input";
+export { PasswordStrength } from "./PasswordStrength";
 export { Badge } from "./Badge";
 export { Switch } from "./Switch";
 export { Card, CardHeader, CardContent, CardFooter } from "./Card";
@@ -8,3 +9,4 @@ export { ScheduleItem } from "./ScheduleItem";
 export { BottomMenu } from "./BottomMenu";
 export { Tabs, TabPanel } from "./Tabs";
 export { Accordion, AccordionItem } from "./Accordion";
+export { SearchBar } from "./SearchBar";
